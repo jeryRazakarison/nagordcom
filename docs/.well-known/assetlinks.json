@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.devdreams.snipetonson",
+      "sha256_cert_fingerprints": [
+        "83:F0:38:30:40:2B:A4:4D:F4:68:9B:03:FA:18:2A:A4:98:8B:62:C5:20:23:C3:6F:2E:7D:86:06:EC:0A:F0:84",
+        "7D:89:A5:21:A9:00:82:E1:45:E4:9E:C4:24:D2:07:C3:F3:5C:F5:69:A2:93:5C:FB:59:CC:F0:9B:F5:9C:69:4D"
+      ]
+    }
+  }
+]
