@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["89863329H8.com.devdreams.snipetonson"],
+        "components": [
+          {
+            "/": "/snipetonson/join/*",
+            "comment": "Snipe ton son : invitation à une session de groupe (?code=XXXXX)"
+          }
+        ]
+      }
+    ]
+  }
+}
