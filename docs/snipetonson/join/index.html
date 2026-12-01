@@ -195,7 +195,8 @@
         if (lang === "en") { document.title = "Snipe your sound - Join the session"; }
 
         // Le code : 5 caractères de l'alphabet du relais (sans 0/O ni 1/I/L).
-        var raw = new URLSearchParams(window.location.search).get("code") || "";
+        var params = new URLSearchParams(window.location.search);
+        var raw = params.get("code") || "";
         var code = raw.toUpperCase();
         var page = document.getElementById("page");
         if (!/^[ABCDEFGHJKMNPQRSTUVWXYZ2-9]{5}$/.test(code)) {
@@ -216,7 +217,8 @@
           // Safari n'ouvre pas un lien universel depuis la page même qu'il désigne :
           // le schéma de l'app prend le relais.
           var open = document.getElementById("open");
-          open.href = "snipetonson://join?code=" + code;
+          // `via=qr` suit jusqu'à l'app : les statistiques savent que le QR code a servi.
+          open.href = "snipetonson://join?code=" + code + (params.get("via") === "qr" ? "&via=qr" : "");
           open.hidden = false;
         } else if (isAndroid) {
           document.getElementById("appstore").hidden = true;
